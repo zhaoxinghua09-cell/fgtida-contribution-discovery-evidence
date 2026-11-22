@@ -1,7 +1,7 @@
 {
   "schema": "ai-manifest/v1",
   "repository": "zhaoxinghua09-cell/fgtida-contribution-discovery-evidence",
-  "role": "规范/投稿仓：加 .well-known/ai.json + README 首屏窄声明",
+  "role": "Submission repo: discovery-evidence package with an explicit absence discipline that records what was searched and what was not found.",
   "what_it_is": "FG-TIDA contribution: discovery evidence (minimum set, absence discipline, two-clock freshness) — submitted for the 1st FG-TIDA meeting, Paris, 2026-11-30/12-01",
   "what_it_is_not": "Not a running commercial service. Not a third-party certification, compliance finding, or regulatory approval.",
   "reproduce": "See the README section \"运行测试 / Running the tests\"; commands are verbatim and require no private network.",
