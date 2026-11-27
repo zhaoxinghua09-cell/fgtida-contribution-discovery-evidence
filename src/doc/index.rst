@@ -72,11 +72,17 @@ History
       - Approval
       - Focus Group
       - Working Group
-    * - 00
+    * - 0.1
       - Discovery evidence: a minimum set, an absence discipline, and a two-clock freshness rule
-      - 2026-11-18 (contribution, not an approved text)
+      -  
       - TIDA
       - No working group yet (declared target: ADXT advisory text, deliverables 2 and 3)
+
+   * - 0.2
+     - Discovery evidence: a minimum set, an absence discipline, and a two-clock freshness rule
+     -
+     - TIDA
+     - No working group yet (declared target: ADXT advisory text, deliverables 2 and 3)
 
 Authors
 -------
@@ -155,10 +161,12 @@ author's own shorthand, not a quotation from any source.
 
 .. toctree::
     :maxdepth: 3
+   :caption: Contents
     :numbered:
     :hidden:
 
-    chapters/01_chapter1
+   chapters/00_scope    
+   chapters/01_chapter1
     chapters/02_chapter2
     chapters/03_chapter3
     chapters/04_chapter4/index
