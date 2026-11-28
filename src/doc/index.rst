@@ -23,7 +23,7 @@ Discovery evidence: a minimum set, an absence discipline, and a two-clock freshn
     \begin{center}\textbf{Contribution to FG-TIDA, first meeting (Paris, 30 November – 1 December 2026)}\end{center}
 
 :Source: Xinghua Zhao, independent researcher (ORCID 0009-0001-0512-1237)
-:Contact: zhaoxinghua06@126.com
+:Contact: zhaoxinghua07@126.com
 :Related: FG-TIDA themes#60 (decision table), themes#62 (draft charter, deliverable 3)
 :Relates to: themes#62 draft charter, proposed deliverables 2 and 3 (issuer acceptance, revocation and freshness across jurisdictions)
 :Nature: Requirements text offered for adoption, amendment or rejection. Not a schema, encoding or protocol proposal. It seeks no role, seat or editorship.
@@ -96,7 +96,7 @@ Authors
       - Contact
     * - Xinghua Zhao
       - Independent researcher (ORCID 0009-0001-0512-1237)
-      - zhaoxinghua06@126.com
+      - zhaoxinghua07@126.com
 
 Keywords
 --------
@@ -158,6 +158,9 @@ author's own shorthand, not a quotation from any source.
     \let\addcontentsline\osiaorigaddcontentsline
     \sphinxtableofcontents
     \osiamainmatter
+
+Contents
+--------
 
 .. toctree::
     :maxdepth: 3
