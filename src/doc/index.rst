@@ -63,26 +63,27 @@ amend or reject, and it seeks no role, seat or editorship.
 History
 -------
 
-.. list-table::
-    :header-rows: 1
-    :widths: 10 26 18 14 32
-
-    * - Version
-      - Document
-      - Approval
-      - Focus Group
-      - Working Group
-    * - 0.1
-      - Discovery evidence: a minimum set, an absence discipline, and a two-clock freshness rule
-      -  
-      - TIDA
-      - No working group yet (declared target: ADXT advisory text, deliverables 2 and 3)
-
-   * - 0.2
-     - Discovery evidence: a minimum set, an absence discipline, and a two-clock freshness rule
-     -
-     - TIDA
-     - No working group yet (declared target: ADXT advisory text, deliverables 2 and 3)
++---------+----------------------------------------+----------+-------------+---------------------+
+| Version | Document                               | Approval | Focus Group | Working Group       |
++=========+========================================+==========+=============+=====================+
+| 0.1     | Discovery evidence: a minimum set,     | —        | TIDA        | Incubation track -  |
+|         | an absence discipline, and a           |          |             | proposed for the    |
+|         | two-clock freshness rule               |          |             | incubation grouping |
+|         |                                        |          |             | (no WG number       |
+|         |                                        |          |             | assigned)           |
++---------+----------------------------------------+----------+-------------+---------------------+
+| 0.2     | Discovery evidence: a minimum set,     | —        | TIDA        | Incubation track -  |
+|         | an absence discipline, and a           |          |             | proposed for the    |
+|         | two-clock freshness rule               |          |             | incubation grouping |
+|         |                                        |          |             | (no WG number       |
+|         |                                        |          |             | assigned)           |
++---------+----------------------------------------+----------+-------------+---------------------+
+| 0.3     | Discovery evidence: a minimum set,     | —        | TIDA        | Incubation track -  |
+|         | an absence discipline, and a           |          |             | proposed for the    |
+|         | two-clock freshness rule               |          |             | incubation grouping |
+|         |                                        |          |             | (no WG number       |
+|         |                                        |          |             | assigned)           |
++---------+----------------------------------------+----------+-------------+---------------------+
 
 Authors
 -------
